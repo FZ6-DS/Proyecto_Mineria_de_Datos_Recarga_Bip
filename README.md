@@ -6,11 +6,8 @@ Entrega final de Minería de Datos IIC2433. El estudio diagnostica la accesibili
 
 - [Notebook integral](Notebook_Integral_Recarga_BIP.ipynb). Reúne la EDA histórica, el código del proyecto y el análisis actualizado.
 - [Mapa para el live demo](Live_Demo_BIP.html). Ábralo directamente en un navegador. Los datos y la cartografía están incorporados en el HTML.
-- [Video de cinco minutos](Presentacion_Final_BIP.mp4). La versión entregada usa texto en pantalla y gráficos, sin narración.
 - [Guion de narración](Guion_Video_BIP.md), sincronizado con las 14 escenas del video.
 - Informe del proyecto en [PDF](Informe_Proyecto_BIP.pdf).
-- Guía para preparar la defensa en [PDF](Preguntas_Defensa_BIP.pdf).
-- [Cambios, inventario y limpieza del repositorio](Guia_Repositorio.md).
 - [Diagnóstico por Zona 777](resultados_integral/diagnostico_zona777.csv), [ranking de paraderos](resultados_integral/ranking_candidatos_bip.csv) y [simulación de cobertura](resultados_integral/comparacion_cobertura_500m.csv).
 
 ## Resultados
